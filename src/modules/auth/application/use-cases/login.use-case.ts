@@ -3,7 +3,6 @@ import { UserRepository } from '../../domain/repositories/user.repository';
 import { HashService } from '../../infrastructure/services/hash.service';
 import { JwtService } from '../../infrastructure/services/jwt.service';
 import { AuthLoginDto } from '../../presentation/dto/login.dto';
-import { access } from 'fs';
 
 @Injectable()
 export class LoginUseCase {
